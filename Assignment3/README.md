@@ -61,7 +61,9 @@ Assignment3/
 
 ## Bonus 1: GitHub Open-Source Collaboration
 
-Not implemented yet.
+Group Leader: Ahsan ALi
+Contributions: 
+-M.Khizar: Requested Pull request and merged Assignment part 3 to the repository
 
 ## Bonus 2: Persistent Navbar
 
