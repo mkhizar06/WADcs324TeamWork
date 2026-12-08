@@ -36,7 +36,7 @@ Assignment3/
 | Roll No. | Name | Role | Vercel URL | GitHub URL |
 |---|---|---|---|---|
 | 04072413001 | Ahsan Ali | Leader | [wadcs324.vercel.app](https://wadcs324.vercel.app/) | [ehhsen/WADcs324](https://github.com/ehhsen/WADcs324) |
-| To be added | Muhammad Khizar | Member | [wadcs324.vercel.app](https://wadcs324.vercel.app/) | [mkhizar06/WAD-CS324](https://github.com/mkhizar06/WAD-CS324) |
+| To be added | Mohammad Khizar | Member | [wadcs324.vercel.app](https://wadcs324-self.vercel.app/) | [mkhizar06/WAD-CS324](https://github.com/mkhizar06/WAD-CS324) |
 
 # Contributions
 
